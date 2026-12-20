@@ -1,6 +1,6 @@
 # 🧰 Config Services
 
-> Dépôt perso regroupant les configurations des services que j'utilise et qui tournent en production.
+> Dépôt perso regroupant les configurations des services que j'ai déployer durant mon alternance.
 > Ici, chaque dossier = un service, avec ses `docker-compose.yml`, scripts et fichiers de conf prêts à l'emploi.
 
 <div align="center">
