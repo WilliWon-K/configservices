@@ -1,14 +1,13 @@
 # 🧰 Config Services
 
-> Dépôt perso regroupant les configurations des services que j'ai déployé durant mon alternance.
+> Dépôt perso regroupant les configurations des services que j'utilise et qui tournent en production.
 > Ici, chaque dossier = un service, avec ses `docker-compose.yml`, scripts et fichiers de conf prêts à l'emploi.
 
 <div align="center">
 
 ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 
 </div>
 
@@ -18,10 +17,11 @@
 
 | Dossier | Service | Description |
 |---|---|---|
-| [`vuln-engine/`](./vuln-engine) | **Moteur de vulnérabilités custom** | API FastAPI qui collecte CVE & zero-days (NVD Delta, CISA KEV, Vendor RSS), corrèle avec l'inventaire OCS et alerte par host. |
 | [`docker-elk/`](./docker-elk) | **ELK Stack** | Stack Elasticsearch + Logstash + Kibana + Beats (Filebeat, Metricbeat, Heartbeat, APM), TLS activé, rôles préconfigurés, Curator en extension. |
 | [`gitlab-docker/`](./gitlab-docker) | **GitLab EE** | Instance GitLab Enterprise Edition en Docker Compose. |
 | [`guacamole/`](./guacamole) | **Apache Guacamole** | Bastion SSH/RDP en Docker Compose, scripts de monitoring (fail2ban metrics, recordings metrics) et vérif certificats. |
+
+> 🔗 **Le moteur de vulnérabilités `vuln-engine`** a migré dans son propre repo : [github.com/wmourzelas/vuln-engine](https://github.com/wmourzelas/vuln-engine)
 
 ---
 
@@ -49,6 +49,17 @@ docker compose up -d
 **Option 2 — l'utiliser directement avec `-f` :**
 ```bash
 docker compose -f fichier.yml up -d
+```
+
+---
+
+## 📁 Arborescence
+
+```
+.
+├── docker-elk/         # Stack ELK complète (TLS, Beats, Curator)
+├── gitlab-docker/      # GitLab EE en Docker Compose
+└── guacamole/          # Bastion Apache Guacamole + monitoring
 ```
 
 ---
