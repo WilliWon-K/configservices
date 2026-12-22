@@ -121,7 +121,7 @@ L'API est ensuite joignable sur `http://<host>:8000/docs` (Swagger auto-génér�
 ## 🧑‍💻 Auteur
 
 **William MOURZELAS** — Alternant Cybersécurité @ Talan Hauts-de-France
-🔗 [github.com/WilliWon-K](https://github.com/WilliWon-K)
+🔗 [github.com/wmourzelas](https://github.com/wmourzelas)
 
 ---
 
